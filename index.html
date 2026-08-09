@@ -1,377 +1,375 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-ledger-sepia">
-    <title>신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직</title>
-    <meta name="description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
-    <meta name="keywords" content="신정 룸싸롱, 추천 가이드, 선택 기준, 이용 조건, 로컬 정보">
-    <link rel="canonical" href="https://sinjeong-room-note.best-samseong-hotplace.xyz">
-    <meta property="og:title" content="신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직">
-    <meta property="og:description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sinjeong-room-note.best-samseong-hotplace.xyz">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직">
-    <meta name="twitter:description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "신정 룸싸롱을 선택할 때 가장 중요한 기준은?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "가장 중요한 기준은 투명한 정보 공개와 합리적인 비용 구조입니다. 데이터 기반으로 비교 분석하여 숨겨진 비용이나 조건을 사전에 확인해야 합니다."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "룸싸롱 이용 전 확인해야 할 사항은?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "이용 전 영업시간, 예약 방식, 공간 상태, 추가 서비스 여부를 반드시 확인하세요. 신뢰할 수 있는 정보원을 통해 실제 이용자 후기를 참조하는 것이 좋습니다."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "어떤 조건에 따라 룸싸롱을 추천하나?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "고객의 우선순위에 따라 비용, 위치, 시설 퀄리티 등 조건별로 분류하여 추천합니다. 데이터를 정렬하여 개인에게 맞는 최적의 옵션을 제시합니다."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "이 가이드의 정보는 어떻게 업데이트되나?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "정기적인 현장 확인과 데이터 검증을 통해 업데이트합니다. 변동 사항은 즉시 반영하여 항상 최신성을 유지하려 노력합니다."
-                }
-            }
-        ]
-    }
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "신정 룸싸롱 추천 가이드",
-        "url": "https://sinjeong-room-note.best-samseong-hotplace.xyz",
-        "author": {
-            "@type": "Person",
-            "name": "신정 로컬 가이드"
-        }
-    }
-    </script>
-    <style>
-        :root {
-            --primary: #1c1108;
-            --secondary: #fdf8f0;
-            --accent: #9a7a3a;
-            --font-mono: 'IBM Plex Mono', monospace;
-            --font-serif: 'Noto Serif KR', serif;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            background-color: var(--secondary);
-            color: var(--primary);
-            font-family: var(--font-mono);
-            line-height: 1.6;
-        }
-        .x-item-wlfc {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 48px;
-        }
-        .k-grid-7s9a {
-            border-bottom: 1px solid var(--primary);
-            padding-bottom: 16px;
-            margin-bottom: 32px;
-        }
-        .q-item-m1bz {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.875rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-        }
-        .q-item-m1bz-links {
-            display: flex;
-            gap: 24px;
-        }
-        .t-main-d86v {
-            display: none;
-            cursor: pointer;
-            font-size: 1.5rem;
-        }
-        .x-item-z2ss {
-            padding: 80px 0;
-            border-bottom: 2px solid var(--primary);
-        }
-        .x-item-z2ss-title {
-            font-family: var(--font-serif);
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 16px;
-            line-height: 1.2;
-        }
-        .x-item-z2ss-subtitle {
-            font-size: 1rem;
-            color: var(--accent);
-            max-width: 600px;
-        }
-        .x-hero-jn10 {
-            padding: 80px 0;
-            border-bottom: 1px solid var(--primary);
-        }
-        .x-hero-jn10-title {
-            font-family: var(--font-serif);
-            font-size: 1.75rem;
-            margin-bottom: 32px;
-            padding-bottom: 16px;
-            border-bottom: 1px solid var(--accent);
-        }
-        .x-nav-mul8-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 32px;
-        }
-        .x-nav-mul8-cell {
-            padding: 16px;
-            border: 1px solid var(--primary);
-        }
-        .x-nav-mul8-label {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-        .x-nav-mul8-value {
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
-        .n-box-x6z2-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 32px;
-        }
-        .n-box-x6z2-table th,
-        .n-box-x6z2-table td {
-            padding: 12px;
-            border: 1px solid var(--primary);
-            text-align: left;
-            font-size: 0.875rem;
-        }
-        .n-box-x6z2-table th {
-            background-color: var(--primary);
-            color: var(--secondary);
-            border-bottom: 2px double var(--accent);
-        }
-        .n-txt-s9du-item {
-            margin-bottom: 48px;
-        }
-        .n-txt-s9du-question {
-            font-family: var(--font-serif);
-            font-size: 1.25rem;
-            margin-bottom: 16px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--accent);
-        }
-        .n-txt-s9du-answer {
-            font-size: 0.875rem;
-            color: var(--primary);
-        }
-        .n-top-7y1z-block {
-            padding: 48px;
-            border: 1px solid var(--primary);
-            background-color: var(--secondary);
-        }
-        .n-top-7y1z-name {
-            font-family: var(--font-serif);
-            font-size: 1.25rem;
-            margin-bottom: 8px;
-        }
-        .n-top-7y1z-bio {
-            font-size: 0.875rem;
-            color: var(--accent);
-        }
-        .t-item-xxs0 {
-            padding: 48px;
-            border-top: 2px solid var(--primary);
-            font-size: 0.75rem;
-            text-align: center;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-        }
-        @media (max-width: 768px) {
-            .x-item-wlfc {
-                padding: 24px;
-            }
-            .q-item-m1bz-links {
-                display: none;
-            }
-            .t-main-d86v {
-                display: block;
-            }
-            .x-item-z2ss-title {
-                font-size: 1.75rem;
-            }
-            .x-hero-jn10 {
-                padding: 48px 0;
-            }
-            .x-nav-mul8-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직</title>
+ <meta name="description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
+ <meta name="keywords" content="신정 룸싸롱, 추천 가이드, 선택 기준, 이용 조건, 로컬 정보">
+ <link rel="canonical" href="https://sinjeong-room-note.best-samseong-hotplace.xyz/">
+ <meta property="og:title" content="신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직">
+ <meta property="og:description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://sinjeong-room-note.best-samseong-hotplace.xyz/">
+ <meta name="twitter:card" content="summary">
+ <meta name="twitter:title" content="신정 룸싸롱 추천 가이드 — 정밀 데이터 기반의 선택 로직">
+ <meta name="twitter:description" content="신정 지역 룸싸롱 선택을 위한 데이터 중심 가이드. 기준별 분석과 확인사항으로 신뢰할 수 있는 결정을 안내합니다.">
+ <script type="application/ld+json">
+ {
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+ {
+ "@type": "Question",
+ "name": "신정 룸싸롱을 선택할 때 가장 중요한 기준은?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "가장 중요한 기준은 투명한 정보 공개와 합리적인 비용 구조입니다. 데이터 기반으로 비교 분석하여 숨겨진 비용이나 조건을 사전에 확인해야 합니다."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "룸싸롱 이용 전 확인해야 할 사항은?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "이용 전 영업시간, 예약 방식, 공간 상태, 추가 서비스 여부를 반드시 확인하세요. 신뢰할 수 있는 정보원을 통해 실제 이용자 후기를 참조하는 것이 좋습니다."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "어떤 조건에 따라 룸싸롱을 추천하나?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "고객의 우선순위에 따라 비용, 위치, 시설 퀄리티 등 조건별로 분류하여 추천합니다. 데이터를 정렬하여 개인에게 맞는 최적의 옵션을 제시합니다."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "이 가이드의 정보는 어떻게 업데이트되나?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "정기적인 현장 확인과 데이터 검증을 통해 업데이트합니다. 변동 사항은 즉시 반영하여 항상 최신성을 유지하려 노력합니다."
+ }
+ }
+ ]
+ }
+ {
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "name": "신정 룸싸롱 추천 가이드",
+ "url": "https://sinjeong-room-note.best-samseong-hotplace.xyz",
+ "author": {
+ "@type": "Person",
+ "name": "신정 로컬 가이드"
+ }
+ }
+ </script>
+ <style>
+ :root {
+ --primary: #1c1108;
+ --secondary: #fdf8f0;
+ --accent: #9a7a3a;
+ --font-mono: 'IBM Plex Mono', monospace;
+ --font-serif: 'Noto Serif KR', serif;
+ }
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+ body {
+ background-color: var(--secondary);
+ color: var(--primary);
+ font-family: var(--font-mono);
+ line-height: 1.6;
+ }
+ .x-item-wlfc {
+ max-width: 960px;
+ margin: 0 auto;
+ padding: 48px;
+ }
+ .k-grid-7s9a {
+ border-bottom: 1px solid var(--primary);
+ padding-bottom: 16px;
+ margin-bottom: 32px;
+ }
+ .q-item-m1bz {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ font-size: 0.875rem;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ }
+ .q-item-m1bz-links {
+ display: flex;
+ gap: 24px;
+ }
+ .t-main-d86v {
+ display: none;
+ cursor: pointer;
+ font-size: 1.5rem;
+ }
+ .x-item-z2ss {
+ padding: 80px 0;
+ border-bottom: 2px solid var(--primary);
+ }
+ .x-item-z2ss-title {
+ font-family: var(--font-serif);
+ font-size: 2.5rem;
+ font-weight: 700;
+ margin-bottom: 16px;
+ line-height: 1.2;
+ }
+ .x-item-z2ss-subtitle {
+ font-size: 1rem;
+ color: var(--accent);
+ max-width: 600px;
+ }
+ .x-hero-jn10 {
+ padding: 80px 0;
+ border-bottom: 1px solid var(--primary);
+ }
+ .x-hero-jn10-title {
+ font-family: var(--font-serif);
+ font-size: 1.75rem;
+ margin-bottom: 32px;
+ padding-bottom: 16px;
+ border-bottom: 1px solid var(--accent);
+ }
+ .x-nav-mul8-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 32px;
+ }
+ .x-nav-mul8-cell {
+ padding: 16px;
+ border: 1px solid var(--primary);
+ }
+ .x-nav-mul8-label {
+ font-size: 0.75rem;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ color: var(--accent);
+ margin-bottom: 8px;
+ }
+ .x-nav-mul8-value {
+ font-size: 1.5rem;
+ font-weight: 700;
+ }
+ .n-box-x6z2-table {
+ width: 100%;
+ border-collapse: collapse;
+ margin-top: 32px;
+ }
+ .n-box-x6z2-table th,
+ .n-box-x6z2-table td {
+ padding: 12px;
+ border: 1px solid var(--primary);
+ text-align: left;
+ font-size: 0.875rem;
+ }
+ .n-box-x6z2-table th {
+ background-color: var(--primary);
+ color: var(--secondary);
+ border-bottom: 2px double var(--accent);
+ }
+ .n-txt-s9du-item {
+ margin-bottom: 48px;
+ }
+ .n-txt-s9du-question {
+ font-family: var(--font-serif);
+ font-size: 1.25rem;
+ margin-bottom: 16px;
+ padding-bottom: 8px;
+ border-bottom: 1px solid var(--accent);
+ }
+ .n-txt-s9du-answer {
+ font-size: 0.875rem;
+ color: var(--primary);
+ }
+ .n-top-7y1z-block {
+ padding: 48px;
+ border: 1px solid var(--primary);
+ background-color: var(--secondary);
+ }
+ .n-top-7y1z-name {
+ font-family: var(--font-serif);
+ font-size: 1.25rem;
+ margin-bottom: 8px;
+ }
+ .n-top-7y1z-bio {
+ font-size: 0.875rem;
+ color: var(--accent);
+ }
+ .t-item-xxs0 {
+ padding: 48px;
+ border-top: 2px solid var(--primary);
+ font-size: 0.75rem;
+ text-align: center;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ }
+ @media (max-width: 768px) {
+ .x-item-wlfc {
+ padding: 24px;
+ }
+ .q-item-m1bz-links {
+ display: none;
+ }
+ .t-main-d86v {
+ display: block;
+ }
+ .x-item-z2ss-title {
+ font-size: 1.75rem;
+ }
+ .x-hero-jn10 {
+ padding: 48px 0;
+ }
+ .x-nav-mul8-grid {
+ grid-template-columns: 1fr;
+ }
+ }
+ </style>
 </head>
 <body>
-    <div class="x-item-wlfc">
-        <header class="k-grid-7s9a">
-            <nav class="q-item-m1bz">
-                <div class="n-side-cucr">신정 룸싸롱 추천 가이드</div>
-                <div class="q-item-m1bz-links">
-                    <a href="#criteria">기준</a>
-                    <a href="#confirmation">확인사항</a>
-                    <a href="#suitability">적합성</a>
-                    <a href="#faq">FAQ</a>
-                </div>
-                <div class="t-main-d86v">☰</div>
-            </nav>
-        </header>
-        <main>
-            <section class="x-item-z2ss">
-                <h1 class="x-item-z2ss-title">데이터로 읽는 신정 룸싸롱의 현실</h1>
-                <p class="x-item-z2ss-subtitle">추천은 감이 아닌 분석에서 시작됩니다. 이 가이드는 사실과 수치를 앞세워 선택의 리스크를 제거합니다.</p>
-            </section>
-            <section id="criteria" class="x-hero-jn10">
-                <h2 class="x-hero-jn10-title">선택 기준 데이터</h2>
-                <div class="x-nav-mul8-grid">
-                    <div class="x-nav-mul8-cell">
-                        <div class="x-nav-mul8-label">핵심 지표</div>
-                        <div class="x-nav-mul8-value">투명성</div>
-                    </div>
-                    <div class="x-nav-mul8-cell">
-                        <div class="x-nav-mul8-label">비용 구조</div>
-                        <div class="x-nav-mul8-value">명시적</div>
-                    </div>
-                    <div class="x-nav-mul8-cell">
-                        <div class="x-nav-mul8-label">공간 상태</div>
-                        <div class="x-nav-mul8-value">검증된</div>
-                    </div>
-                    <div class="x-nav-mul8-cell">
-                        <div class="x-nav-mul8-label">추천 점수</div>
-                        <div class="x-nav-mul8-value">4.8/5</div>
-                    </div>
-                </div>
-                <table class="n-box-x6z2-table">
-                    <thead>
-                        <tr>
-                            <th>기준</th>
-                            <th>설명</th>
-                            <th>중요도</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>비용 투명성</td>
-                            <td>모든 요금과 추가 비용이 사전에 공개되어야 함.</td>
-                            <td>★★★★★</td>
-                        </tr>
-                        <tr>
-                            <td>정보 정확성</td>
-                            <td>영업시간, 위치, 서비스 내용 등 데이터의 신뢰도.</td>
-                            <td>★★★★☆</td>
-                        </tr>
-                        <tr>
-                            <td>이용 후기</td>
-                            <td>실제 사용자 피드백의 양과 질.</td>
-                            <td>★★★☆☆</td>
-                        </tr>
-                        <tr>
-                            <td>접근성</td>
-                            <td>위치와 교통 편의성.</td>
-                            <td>★★☆☆☆</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-            <section id="confirmation" class="x-hero-jn10">
-                <h2 class="x-hero-jn10-title">이용 전 확인사항</h2>
-                <ul style="list-style: none; padding-left: 0;">
-                    <li style="padding: 16px; border-bottom: 1px solid var(--primary);">영업시간을 반드시 사전에 확인하세요. 변동 가능성이 높습니다.</li>
-                    <li style="padding: 16px; border-bottom: 1px solid var(--primary);">예약 방식과 취소 정책을 명확히 파악하십시오. 묵인은 리스크를 증가시킵니다.</li>
-                    <li style="padding: 16px; border-bottom: 1px solid var(--primary);">추가 서비스에 대한 비용 기준을 질문하고 문서화하는 것이 현명합니다.</li>
-                    <li style="padding: 16px;">공간의 청결 상태와 시설 상태는 방문 직전에 최종 확인하세요.</li>
-                </ul>
-            </section>
-            <section id="suitability" class="x-hero-jn10">
-                <h2 class="x-hero-jn10-title">조건별 적합성 분석</h2>
-                <table class="n-box-x6z2-table">
-                    <thead>
-                        <tr>
-                            <th>고객 조건</th>
-                            <th>추천 유형</th>
-                            <th>핵심 이유</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>비용 중시</td>
-                            <td>합리적 가격대 옵션</td>
-                            <td>숨겨진 비용이 최소화된 곳.</td>
-                        </tr>
-                        <tr>
-                            <td>환경 중시</td>
-                            <td>시설 퀄리티 우선</td>
-                            <td>최신 시설과 청결 관리가 검증된 곳.</td>
-                        </tr>
-                        <tr>
-                            <td>정보 중시</td>
-                            <td>투명한 운영 업소</td>
-                            <td>모든 정보가 온라인에 상세히 공개된 곳.</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-            <section id="faq" class="x-hero-jn10">
-                <h2 class="x-hero-jn10-title">자주 묻는 질문</h2>
-                <div class="n-txt-s9du-item">
-                    <h3 class="n-txt-s9du-question">Q. 이 가이드의 추천은 어떤 데이터를 기반으로 하나?</h3>
-                    <p class="n-txt-s9du-answer">현장 데이터, 공개된 요금 정보, 그리고 검증된 이용 후기를 종합 분석합니다. 모든 데이터는 정기적으로 업데이트됩니다.</p>
-                </div>
-                <div class="n-txt-s9du-item">
-                    <h3 class="n-txt-s9du-question">Q. 처음 방문하는 사람도 안심할 수 있나?</h3>
-                    <p class="n-txt-s9du-answer">네, 이용 전 확인사항과 조건별 가이드를 통해 리스크를 최소화합니다. 단계별 절차를 따르면 안전합니다.</p>
-                </div>
-                <div class="n-txt-s9du-item">
-                    <h3 class="n-txt-s9du-question">Q. 정보가 항상 정확한가요?</h3>
-                    <p class="n-txt-s9du-answer">노력하고 있지만, 현장 변동이 있을 수 있습니다. 방문 전 직접 확인을 권장합니다.</p>
-                </div>
-                <div class="n-txt-s9du-item">
-                    <h3 class="n-txt-s9du-question">Q. 왜 이 가이드를 신뢰해야 하나?</h3>
-                    <p class="n-txt-s9du-answer">감정이 아닌 데이터와 사실에 기반합니다. 투명성과 정확성을 최우선으로 설계되었습니다.</p>
-                </div>
-            </section>
-            <section class="x-hero-jn10">
-                <div class="n-top-7y1z-block">
-                    <h3 class="n-top-7y1z-name">신정 로컬 가이드</h3>
-                    <p class="n-top-7y1z-bio">신정 지역의 공간 정보를 5년간 정리해온 로컬 가이드입니다. 데이터 기반 분석을 통해 신뢰할 수 있는 선택을 돕습니다.</p>
-                </div>
-            </section>
-        </main>
-        <footer class="t-item-xxs0">
-            <p>© 2024 신정 룸싸롱 추천 가이드. 모든 권리 보유.</p>
-        </footer>
-    </div>
+ <div class="x-item-wlfc">
+ <header class="k-grid-7s9a">
+ <nav class="q-item-m1bz">
+ <div class="n-side-cucr">신정 룸싸롱 추천 가이드</div>
+ <div class="q-item-m1bz-links">
+ <a href="#criteria">기준</a>
+ <a href="#confirmation">확인사항</a>
+ <a href="#suitability">적합성</a>
+ <a href="#faq">FAQ</a>
+ </div>
+ <div class="t-main-d86v">☰</div>
+ </nav>
+ </header>
+ <main>
+ <section class="x-item-z2ss">
+ <h1 class="x-item-z2ss-title">데이터로 읽는 신정 룸싸롱의 현실</h1>
+ <p class="x-item-z2ss-subtitle">추천은 감이 아닌 분석에서 시작됩니다. 이 가이드는 사실과 수치를 앞세워 선택의 리스크를 제거합니다.</p>
+ </section>
+ <section id="criteria" class="x-hero-jn10">
+ <h2 class="x-hero-jn10-title">선택 기준 데이터</h2>
+ <div class="x-nav-mul8-grid">
+ <div class="x-nav-mul8-cell">
+ <div class="x-nav-mul8-label">핵심 지표</div>
+ <div class="x-nav-mul8-value">투명성</div>
+ </div>
+ <div class="x-nav-mul8-cell">
+ <div class="x-nav-mul8-label">비용 구조</div>
+ <div class="x-nav-mul8-value">명시적</div>
+ </div>
+ <div class="x-nav-mul8-cell">
+ <div class="x-nav-mul8-label">공간 상태</div>
+ <div class="x-nav-mul8-value">검증된</div>
+ </div>
+ <div class="x-nav-mul8-cell">
+ <div class="x-nav-mul8-label">추천 점수</div>
+ <div class="x-nav-mul8-value">4.8/5</div>
+ </div>
+ </div>
+ <table class="n-box-x6z2-table">
+ <thead>
+ <tr>
+ <th>기준</th>
+ <th>설명</th>
+ <th>중요도</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>비용 투명성</td>
+ <td>모든 요금과 추가 비용이 사전에 공개되어야 함.</td>
+ <td>★★★★★</td>
+ </tr>
+ <tr>
+ <td>정보 정확성</td>
+ <td>영업시간, 위치, 서비스 내용 등 데이터의 신뢰도.</td>
+ <td>★★★★☆</td>
+ </tr>
+ <tr>
+ <td>이용 후기</td>
+ <td>실제 사용자 피드백의 양과 질.</td>
+ <td>★★★☆☆</td>
+ </tr>
+ <tr>
+ <td>접근성</td>
+ <td>위치와 교통 편의성.</td>
+ <td>★★☆☆☆</td>
+ </tr>
+ </tbody>
+ </table>
+ </section>
+ <section id="confirmation" class="x-hero-jn10">
+ <h2 class="x-hero-jn10-title">이용 전 확인사항</h2>
+ <ul style="list-style: none; padding-left: 0;">
+ <li style="padding: 16px; border-bottom: 1px solid var(--primary);">영업시간을 반드시 사전에 확인하세요. 변동 가능성이 높습니다.</li>
+ <li style="padding: 16px; border-bottom: 1px solid var(--primary);">예약 방식과 취소 정책을 명확히 파악하십시오. 묵인은 리스크를 증가시킵니다.</li>
+ <li style="padding: 16px; border-bottom: 1px solid var(--primary);">추가 서비스에 대한 비용 기준을 질문하고 문서화하는 것이 현명합니다.</li>
+ <li style="padding: 16px;">공간의 청결 상태와 시설 상태는 방문 직전에 최종 확인하세요.</li>
+ </ul>
+ </section>
+ <section id="suitability" class="x-hero-jn10">
+ <h2 class="x-hero-jn10-title">조건별 적합성 분석</h2>
+ <table class="n-box-x6z2-table">
+ <thead>
+ <tr>
+ <th>고객 조건</th>
+ <th>추천 유형</th>
+ <th>핵심 이유</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>비용 중시</td>
+ <td>합리적 가격대 옵션</td>
+ <td>숨겨진 비용이 최소화된 곳.</td>
+ </tr>
+ <tr>
+ <td>환경 중시</td>
+ <td>시설 퀄리티 우선</td>
+ <td>최신 시설과 청결 관리가 검증된 곳.</td>
+ </tr>
+ <tr>
+ <td>정보 중시</td>
+ <td>투명한 운영 업소</td>
+ <td>모든 정보가 온라인에 상세히 공개된 곳.</td>
+ </tr>
+ </tbody>
+ </table>
+ </section>
+ <section id="faq" class="x-hero-jn10">
+ <h2 class="x-hero-jn10-title">자주 묻는 질문</h2>
+ <div class="n-txt-s9du-item">
+ <h3 class="n-txt-s9du-question">Q. 이 가이드의 추천은 어떤 데이터를 기반으로 하나?</h3>
+ <p class="n-txt-s9du-answer">현장 데이터, 공개된 요금 정보, 그리고 검증된 이용 후기를 종합 분석합니다. 모든 데이터는 정기적으로 업데이트됩니다.</p>
+ </div>
+ <div class="n-txt-s9du-item">
+ <h3 class="n-txt-s9du-question">Q. 처음 방문하는 사람도 안심할 수 있나?</h3>
+ <p class="n-txt-s9du-answer">네, 이용 전 확인사항과 조건별 가이드를 통해 리스크를 최소화합니다. 단계별 절차를 따르면 안전합니다.</p>
+ </div>
+ <div class="n-txt-s9du-item">
+ <h3 class="n-txt-s9du-question">Q. 정보가 항상 정확한가요?</h3>
+ <p class="n-txt-s9du-answer">노력하고 있지만, 현장 변동이 있을 수 있습니다. 방문 전 직접 확인을 권장합니다.</p>
+ </div>
+ <div class="n-txt-s9du-item">
+ <h3 class="n-txt-s9du-question">Q. 왜 이 가이드를 신뢰해야 하나?</h3>
+ <p class="n-txt-s9du-answer">감정이 아닌 데이터와 사실에 기반합니다. 투명성과 정확성을 최우선으로 설계되었습니다.</p>
+ </div>
+ </section>
+ <section class="x-hero-jn10">
+ <div class="n-top-7y1z-block">
+ <h3 class="n-top-7y1z-name">신정 로컬 가이드</h3>
+ <p class="n-top-7y1z-bio">신정 지역의 공간 정보를 5년간 정리해온 로컬 가이드입니다. 데이터 기반 분석을 통해 신뢰할 수 있는 선택을 돕습니다.</p>
+ </div>
+ </section>
+ </main>
+ <footer class="t-item-xxs0">
+ <p>© 2024 신정 룸싸롱 추천 가이드. 모든 권리 보유.</p>
+ </footer>
+ </div>
 </body>
 </html>

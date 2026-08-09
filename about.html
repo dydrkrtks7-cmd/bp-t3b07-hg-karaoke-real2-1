@@ -1,278 +1,277 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-ledger-sepia">
-    <title>신정 룸싸롱 상세 정보 | 데이터 시그널 분석</title>
-    <meta name="description" content="신정 룸싸롱의 구체적 운영 데이터와 지역 시그널을 분석합니다. 접근성, 인프라, 시장 동향 등 상세 정보를 통해 편향 없는 선택의 기반을 제공합니다.">
-    <meta name="keywords" content="신정 룸싸롱, 상세 정보, 지역 시그널, 데이터 분석, 접근성, 인프라 분석, 시장 동향">
-    <link rel="canonical" href="https://sinjeong-room-note.best-samseong-hotplace.xyz/information">
-    <meta property="og:title" content="신정 룸싸롱 상세 정보 — 데이터 시그널 완전 해부">
-    <meta property="og:description" content="신정 룸싸롱의 구체적 운영 데이터와 지역 시그널을 분석합니다. 접근성, 인프라, 시장 동향 등 상세 정보를 통해 편향 없는 선택의 기반을 제공합니다.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sinjeong-room-note.best-samseong-hotplace.xyz/information">
-    <style>
-        :root {
-            --color-bg: #f5f1ea;
-            --color-text: #3d3529;
-            --color-text-secondary: #6b604f;
-            --color-accent: #c45832;
-            --color-border: #d9d0c3;
-            --color-card-bg: #ffffff;
-            --font-main: 'Noto Sans KR', sans-serif;
-            --font-title: 'Noto Serif KR', serif;
-            --spacing-xs: 0.5rem;
-            --spacing-sm: 1rem;
-            --spacing-md: 1.5rem;
-            --spacing-lg: 2.5rem;
-            --spacing-xl: 4rem;
-            --max-width-content: 1200px;
-            --border-radius: 4px;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: var(--font-main);
-            background-color: var(--color-bg);
-            color: var(--color-text);
-            line-height: 1.7;
-            padding: var(--spacing-lg);
-        }
-        .x-item-wlfc {
-            max-width: var(--max-width-content);
-            margin: 0 auto var(--spacing-xl);
-            border-bottom: 1px solid var(--color-border);
-            padding-bottom: var(--spacing-lg);
-        }
-        .k-grid-7s9a {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: var(--spacing-md);
-            margin-bottom: var(--spacing-lg);
-        }
-        .q-item-m1bz {
-            background: var(--color-card-bg);
-            border: 1px solid var(--color-border);
-            border-radius: var(--border-radius);
-            padding: var(--spacing-md);
-            transition: box-shadow 0.2s;
-        }
-        .q-item-m1bz:hover {
-            box-shadow: 0 4px 12px rgba(61, 53, 41, 0.1);
-        }
-        .q-item-m1bz-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: var(--spacing-xs);
-            margin-top: var(--spacing-sm);
-        }
-        .q-item-m1bz-links a {
-            display: inline-block;
-            padding: 0.25rem 0.75rem;
-            background-color: var(--color-bg);
-            border: 1px solid var(--color-border);
-            border-radius: 20px;
-            color: var(--color-text-secondary);
-            text-decoration: none;
-            font-size: 0.875rem;
-            transition: background-color 0.2s, color 0.2s;
-        }
-        .q-item-m1bz-links a:hover {
-            background-color: var(--color-accent);
-            color: #fff;
-            border-color: var(--color-accent);
-        }
-        .t-main-d86v {
-            font-family: var(--font-title);
-            font-size: 2.5rem;
-            line-height: 1.2;
-            color: var(--color-text);
-            margin-bottom: var(--spacing-md);
-        }
-        .x-item-z2ss {
-            margin-bottom: var(--spacing-lg);
-        }
-        .x-item-z2ss-title {
-            font-size: 1.25rem;
-            font-weight: 700;
-            margin-bottom: var(--spacing-xs);
-            color: var(--color-accent);
-        }
-        .x-item-z2ss-subtitle {
-            font-size: 1rem;
-            color: var(--color-text-secondary);
-            margin-bottom: var(--spacing-sm);
-        }
-        .x-hero-jn10 {
-            text-align: center;
-            margin-bottom: var(--spacing-xl);
-        }
-        .x-hero-jn10-title {
-            font-family: var(--font-title);
-            font-size: 3rem;
-            line-height: 1.1;
-            color: var(--color-text);
-            margin-bottom: var(--spacing-sm);
-        }
-        .x-nav-mul8-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: var(--spacing-sm);
-            margin-bottom: var(--spacing-xl);
-        }
-        .x-nav-mul8-grid a {
-            display: block;
-            padding: var(--spacing-sm);
-            background-color: var(--color-card-bg);
-            border: 1px solid var(--color-border);
-            border-radius: var(--border-radius);
-            text-decoration: none;
-            color: var(--color-text);
-            text-align: center;
-            font-weight: 500;
-            transition: border-color 0.2s, background-color 0.2s;
-        }
-        .x-nav-mul8-grid a:hover, .x-nav-mul8-grid a[aria-current="page"] {
-            border-color: var(--color-accent);
-            background-color: #fff7f3;
-        }
-        @media (max-width: 768px) {
-            body { padding: var(--spacing-md); }
-            .t-main-d86v, .x-hero-jn10-title { font-size: 2rem; }
-            .k-grid-7s9a { grid-template-columns: 1fr; }
-            .x-nav-mul8-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>신정 룸싸롱 상세 정보 | 데이터 시그널 분석</title>
+ <meta name="description" content="신정 룸싸롱의 구체적 운영 데이터와 지역 시그널을 분석합니다. 접근성, 인프라, 시장 동향 등 상세 정보를 통해 편향 없는 선택의 기반을 제공합니다.">
+ <meta name="keywords" content="신정 룸싸롱, 상세 정보, 지역 시그널, 데이터 분석, 접근성, 인프라 분석, 시장 동향">
+ <link rel="canonical" href="https://sinjeong-room-note.best-samseong-hotplace.xyz/about.html">
+ <meta property="og:title" content="신정 룸싸롱 상세 정보 | 데이터 시그널 분석">
+ <meta property="og:description" content="신정 룸싸롱의 구체적 운영 데이터와 지역 시그널을 분석합니다. 접근성, 인프라, 시장 동향 등 상세 정보를 통해 편향 없는 선택의 기반을 제공합니다.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://sinjeong-room-note.best-samseong-hotplace.xyz/about.html">
+ <style>
+ :root {
+ --color-bg: #f5f1ea;
+ --color-text: #3d3529;
+ --color-text-secondary: #6b604f;
+ --color-accent: #c45832;
+ --color-border: #d9d0c3;
+ --color-card-bg: #ffffff;
+ --font-main: 'Noto Sans KR', sans-serif;
+ --font-title: 'Noto Serif KR', serif;
+ --spacing-xs: 0.5rem;
+ --spacing-sm: 1rem;
+ --spacing-md: 1.5rem;
+ --spacing-lg: 2.5rem;
+ --spacing-xl: 4rem;
+ --max-width-content: 1200px;
+ --border-radius: 4px;
+ }
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ body {
+ font-family: var(--font-main);
+ background-color: var(--color-bg);
+ color: var(--color-text);
+ line-height: 1.7;
+ padding: var(--spacing-lg);
+ }
+ .x-item-wlfc {
+ max-width: var(--max-width-content);
+ margin: 0 auto var(--spacing-xl);
+ border-bottom: 1px solid var(--color-border);
+ padding-bottom: var(--spacing-lg);
+ }
+ .k-grid-7s9a {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+ gap: var(--spacing-md);
+ margin-bottom: var(--spacing-lg);
+ }
+ .q-item-m1bz {
+ background: var(--color-card-bg);
+ border: 1px solid var(--color-border);
+ border-radius: var(--border-radius);
+ padding: var(--spacing-md);
+ transition: box-shadow 0.2s;
+ }
+ .q-item-m1bz:hover {
+ box-shadow: 0 4px 12px rgba(61, 53, 41, 0.1);
+ }
+ .q-item-m1bz-links {
+ display: flex;
+ flex-wrap: wrap;
+ gap: var(--spacing-xs);
+ margin-top: var(--spacing-sm);
+ }
+ .q-item-m1bz-links a {
+ display: inline-block;
+ padding: 0.25rem 0.75rem;
+ background-color: var(--color-bg);
+ border: 1px solid var(--color-border);
+ border-radius: 20px;
+ color: var(--color-text-secondary);
+ text-decoration: none;
+ font-size: 0.875rem;
+ transition: background-color 0.2s, color 0.2s;
+ }
+ .q-item-m1bz-links a:hover {
+ background-color: var(--color-accent);
+ color: #fff;
+ border-color: var(--color-accent);
+ }
+ .t-main-d86v {
+ font-family: var(--font-title);
+ font-size: 2.5rem;
+ line-height: 1.2;
+ color: var(--color-text);
+ margin-bottom: var(--spacing-md);
+ }
+ .x-item-z2ss {
+ margin-bottom: var(--spacing-lg);
+ }
+ .x-item-z2ss-title {
+ font-size: 1.25rem;
+ font-weight: 700;
+ margin-bottom: var(--spacing-xs);
+ color: var(--color-accent);
+ }
+ .x-item-z2ss-subtitle {
+ font-size: 1rem;
+ color: var(--color-text-secondary);
+ margin-bottom: var(--spacing-sm);
+ }
+ .x-hero-jn10 {
+ text-align: center;
+ margin-bottom: var(--spacing-xl);
+ }
+ .x-hero-jn10-title {
+ font-family: var(--font-title);
+ font-size: 3rem;
+ line-height: 1.1;
+ color: var(--color-text);
+ margin-bottom: var(--spacing-sm);
+ }
+ .x-nav-mul8-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+ gap: var(--spacing-sm);
+ margin-bottom: var(--spacing-xl);
+ }
+ .x-nav-mul8-grid a {
+ display: block;
+ padding: var(--spacing-sm);
+ background-color: var(--color-card-bg);
+ border: 1px solid var(--color-border);
+ border-radius: var(--border-radius);
+ text-decoration: none;
+ color: var(--color-text);
+ text-align: center;
+ font-weight: 500;
+ transition: border-color 0.2s, background-color 0.2s;
+ }
+ .x-nav-mul8-grid a:hover, .x-nav-mul8-grid a[aria-current="page"] {
+ border-color: var(--color-accent);
+ background-color: #fff7f3;
+ }
+ @media (max-width: 768px) {
+ body { padding: var(--spacing-md); }
+ .t-main-d86v, .x-hero-jn10-title { font-size: 2rem; }
+ .k-grid-7s9a { grid-template-columns: 1fr; }
+ .x-nav-mul8-grid { grid-template-columns: repeat(2, 1fr); }
+ }
+ </style>
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
 
-    <nav class="x-nav-mul8-grid">
-        <a href="/" aria-label="홈 페이지로 이동">홈</a>
-        <a href="/guide" aria-label="추천 가이드 페이지로 이동">추천 가이드</a>
-        <a href="/information" aria-current="page" aria-label="정보 페이지로 이동">정보</a>
-        <a href="/review" aria-label="이용 후기 페이지로 이동">이용 후기</a>
-        <a href="/contact" aria-label="문의 페이지로 이동">문의</a>
-    </nav>
+ <nav class="x-nav-mul8-grid">
+ <a href="/" aria-label="홈 페이지로 이동">홈</a>
+ <a href="/guide" aria-label="추천 가이드 페이지로 이동">추천 가이드</a>
+ <a href="/information" aria-current="page" aria-label="정보 페이지로 이동">정보</a>
+ <a href="/review" aria-label="이용 후기 페이지로 이동">이용 후기</a>
+ <a href="/contact" aria-label="문의 페이지로 이동">문의</a>
+ </nav>
 
-    <main>
-        <section class="x-hero-jn10">
-            <h1 class="x-hero-jn10-title">신정 룸싸롱, 데이터로 읽는 본질</h1>
-            <p class="x-item-z2ss-subtitle">감이 아닌 숫자와 시그널로 구성된 지역 분석. 당신의 선택을 위한 투명한 원장.</p>
-        </section>
+ <main>
+ <section class="x-hero-jn10">
+ <h1 class="x-hero-jn10-title">신정 룸싸롱, 데이터로 읽는 본질</h1>
+ <p class="x-item-z2ss-subtitle">감이 아닌 숫자와 시그널로 구성된 지역 분석. 당신의 선택을 위한 투명한 원장.</p>
+ </section>
 
-        <div class="x-item-wlfc">
-            <h2 class="t-main-d86v">지역 인프라 & 접근성 데이터</h2>
-            <p>모든 화려한 설명은 잠시. 먼저 '어떻게 가고, 어디에 있는가'가 핵심입니다. 신정 지역 룸싸롱의 물리적 시그널을 데이터로 정리했습니다.</p>
+ <div class="x-item-wlfc">
+ <h2 class="t-main-d86v">지역 인프라 & 접근성 데이터</h2>
+ <p>모든 화려한 설명은 잠시. 먼저 '어떻게 가고, 어디에 있는가'가 핵심입니다. 신정 지역 룸싸롱의 물리적 시그널을 데이터로 정리했습니다.</p>
 
-            <div class="k-grid-7s9a">
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">교통 접근성</h3>
-                    <p class="x-item-z2ss-subtitle">가장 현실적인 이동 경로</p>
-                    <p>도보 10분 이내 지하철역 확보 여부가 최대 관심사. 주요 도로와의 거리, 심야 교통편 편의성을 기준으로 접근성을 등급화합니다. '가까움'은 곧 '안전한 귀가'와 직결됩니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-accessibility">상세 분석 보기</a>
-                        <a href="#map-data">지도 데이터</a>
-                    </div>
-                </article>
+ <div class="k-grid-7s9a">
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">교통 접근성</h3>
+ <p class="x-item-z2ss-subtitle">가장 현실적인 이동 경로</p>
+ <p>도보 10분 이내 지하철역 확보 여부가 최대 관심사. 주요 도로와의 거리, 심야 교통편 편의성을 기준으로 접근성을 등급화합니다. '가까움'은 곧 '안전한 귀가'와 직결됩니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-accessibility">상세 분석 보기</a>
+ <a href="#map-data">지도 데이터</a>
+ </div>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">영업 환경 시그널</h3>
-                    <p class="x-item-z2ss-subtitle">보이는 것과 보이지 않는 것</p>
-                    <p>간판의 밝기, 주변 상권의 활기, 인도의 조도 등 정성적 관찰을 정량화한 '환경 점수'를 제시합니다. 이 점수는 해당 업소의 활성화 수준을 간접적으로 보여줍니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-environment">환경 평가 기준</a>
-                    </div>
-                </article>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">영업 환경 시그널</h3>
+ <p class="x-item-z2ss-subtitle">보이는 것과 보이지 않는 것</p>
+ <p>간판의 밝기, 주변 상권의 활기, 인도의 조도 등 정성적 관찰을 정량화한 '환경 점수'를 제시합니다. 이 점수는 해당 업소의 활성화 수준을 간접적으로 보여줍니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-environment">환경 평가 기준</a>
+ </div>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">상권 구조 & 경쟁도</h3>
-                    <p class="x-item-z2ss-subtitle">밀집 지역의 장단점</p>
-                    <p>신정 지역 내 룸싸롱 분포 밀도는 선택의 폭과 경쟁에 직접적 영향을 미칩니다. 과도한 밀집은 가격 경쟁을, 외딴 위치는 접근성 문제를 야기합니다. 데이터 기반 상권 분석이 필요합니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-competition">상권 분포도</a>
-                    </div>
-                </article>
-            </div>
-        </div>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">상권 구조 & 경쟁도</h3>
+ <p class="x-item-z2ss-subtitle">밀집 지역의 장단점</p>
+ <p>신정 지역 내 룸싸롱 분포 밀도는 선택의 폭과 경쟁에 직접적 영향을 미칩니다. 과도한 밀집은 가격 경쟁을, 외딴 위치는 접근성 문제를 야기합니다. 데이터 기반 상권 분석이 필요합니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-competition">상권 분포도</a>
+ </div>
+ </article>
+ </div>
+ </div>
 
-        <div class="x-item-wlfc">
-            <h2 class="t-main-d86v">운영 데이터 & 시장 동향</h2>
-            <p>어떤 곳이 트렌드를 선도하고, 어떤 곳이 안정적으로 자리 잡았는지. 시장의 흐름을 데이터로 파악하십시오.</p>
+ <div class="x-item-wlfc">
+ <h2 class="t-main-d86v">운영 데이터 & 시장 동향</h2>
+ <p>어떤 곳이 트렌드를 선도하고, 어떤 곳이 안정적으로 자리 잡았는지. 시장의 흐름을 데이터로 파악하십시오.</p>
 
-            <div class="k-grid-7s9a">
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">영업 시간 & 휴무 패턴</h3>
-                    <p class="x-item-z2ss-subtitle">일관성의 가치</p>
-                    <p>예고 없는 휴무는 가장 큰 불신 요소입니다. 정기적인 영업 일정 유지 여부, 시즌별 변동폭 등을 분석해 '신뢰도' 점수를 산출합니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-schedule">영업 패턴 분석</a>
-                    </div>
-                </article>
+ <div class="k-grid-7s9a">
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">영업 시간 & 휴무 패턴</h3>
+ <p class="x-item-z2ss-subtitle">일관성의 가치</p>
+ <p>예고 없는 휴무는 가장 큰 불신 요소입니다. 정기적인 영업 일정 유지 여부, 시즌별 변동폭 등을 분석해 '신뢰도' 점수를 산출합니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-schedule">영업 패턴 분석</a>
+ </div>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">가격 구조 투명성</h3>
-                    <p class="x-item-z2ss-subtitle">숨겨진 비용은 없다</p>
-                    <p>기본 가격 외에 추가되는 '시스템 이용료', '세팅비' 등 유사 비용의 존재 여부와 비율을 분석합니다. 진정한 투명성은 숫자에서 시작됩니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-pricing">가격 비교표</a>
-                    </div>
-                </article>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">가격 구조 투명성</h3>
+ <p class="x-item-z2ss-subtitle">숨겨진 비용은 없다</p>
+ <p>기본 가격 외에 추가되는 '시스템 이용료', '세팅비' 등 유사 비용의 존재 여부와 비율을 분석합니다. 진정한 투명성은 숫자에서 시작됩니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-pricing">가격 비교표</a>
+ </div>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">최신 트렌드 반영도</h3>
-                    <p class="x-item-z2ss-subtitle">과거에 머무는가, 현재를 살아가는가</p>
-                    <p>인테리어 리뉴얼 주기, 시스템 도입 현황(예: 자체 어플리케이션), 프로모션 형태 등을 통해 업소의 혁신 의지를 가늠합니다.</p>
-                    <div class="q-item-m1bz-links">
-                        <a href="#detail-trend">트렌드 지표</a>
-                    </div>
-                </article>
-            </div>
-        </div>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">최신 트렌드 반영도</h3>
+ <p class="x-item-z2ss-subtitle">과거에 머무는가, 현재를 살아가는가</p>
+ <p>인테리어 리뉴얼 주기, 시스템 도입 현황(예: 자체 어플리케이션), 프로모션 형태 등을 통해 업소의 혁신 의지를 가늠합니다.</p>
+ <div class="q-item-m1bz-links">
+ <a href="#detail-trend">트렌드 지표</a>
+ </div>
+ </article>
+ </div>
+ </div>
 
-        <div class="x-item-wlfc">
-            <h2 class="t-main-d86v">지역 특성 & 로컬 인사이트</h2>
-            <p>신정이라는 공간 자체가 가진 맥락. 단순한 업소 정보 너머의 지역적 배경이 당신의 선택을 더 현명하게 만들 수 있습니다.</p>
+ <div class="x-item-wlfc">
+ <h2 class="t-main-d86v">지역 특성 & 로컬 인사이트</h2>
+ <p>신정이라는 공간 자체가 가진 맥락. 단순한 업소 정보 너머의 지역적 배경이 당신의 선택을 더 현명하게 만들 수 있습니다.</p>
 
-            <div class="x-item-z2ss">
-                <h3 class="x-item-z2ss-title">상권의 역사적 맥락</h3>
-                <p>신정 지역 상권은 어떻게 형성되었으며, 룸싸롱 업종은 이 맥락 속에서 어떤 위치를 점유하고 있는지 분석합니다. 일시적인 유행이 아닌 구조적 특성을 파악해야 합니다.</p>
-            </div>
+ <div class="x-item-z2ss">
+ <h3 class="x-item-z2ss-title">상권의 역사적 맥락</h3>
+ <p>신정 지역 상권은 어떻게 형성되었으며, 룸싸롱 업종은 이 맥락 속에서 어떤 위치를 점유하고 있는지 분석합니다. 일시적인 유행이 아닌 구조적 특성을 파악해야 합니다.</p>
+ </div>
 
-            <div class="x-item-z2ss">
-                <h3 class="x-item-z2ss-title">인구 구조 & 수요 패턴</h3>
-                <p>배후 수요층의 연령, 직업군, 소비 습관 데이터는 업소들의 타겟팅 전략을 이해하는 데 필수적입니다. 당신이 만날 가능성 높은 분위기의 실마리가 여기에 있습니다.</p>
-            </div>
+ <div class="x-item-z2ss">
+ <h3 class="x-item-z2ss-title">인구 구조 & 수요 패턴</h3>
+ <p>배후 수요층의 연령, 직업군, 소비 습관 데이터는 업소들의 타겟팅 전략을 이해하는 데 필수적입니다. 당신이 만날 가능성 높은 분위기의 실마리가 여기에 있습니다.</p>
+ </div>
 
-            <div class="x-item-z2ss">
-                <h3 class="x-item-z2ss-title">지역 커뮤니티 시그널</h3>
-                <p>로컬 온라인 커뮤니티, 지방 자치구 관련 데이터 등에서 나타나는 특정 업소 또는 상권에 대한 공식적이든 비공식적이든 여론의 흐름. 이를 무시한 선택은 위험합니다.</p>
-            </div>
-        </div>
+ <div class="x-item-z2ss">
+ <h3 class="x-item-z2ss-title">지역 커뮤니티 시그널</h3>
+ <p>로컬 온라인 커뮤니티, 지방 자치구 관련 데이터 등에서 나타나는 특정 업소 또는 상권에 대한 공식적이든 비공식적이든 여론의 흐름. 이를 무시한 선택은 위험합니다.</p>
+ </div>
+ </div>
 
-        <div class="x-item-wlfc">
-            <h2 class="t-main-d86v">데이터 기반 선택 로직 FAQ</h2>
-            <p>자주 묻는 질문에 대한 데이터 중심의 답변입니다. 감정이 아닌 논리로 답변하겠습니다.</p>
+ <div class="x-item-wlfc">
+ <h2 class="t-main-d86v">데이터 기반 선택 로직 FAQ</h2>
+ <p>자주 묻는 질문에 대한 데이터 중심의 답변입니다. 감정이 아닌 논리로 답변하겠습니다.</p>
 
-            <div class="k-grid-7s9a">
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">Q. 왜 단순한 '추천' 대신 '데이터 분석'인가?</h3>
-                    <p>추천은 주관적 취향의 산물입니다. 데이터는 객관적 사실의 정리입니다. 우리는 당신에게 '내가 좋아하는 곳'이 아닌 '당신이 만족할 법한 조건을 갖춘 곳'을 찾는 도구를 제공합니다.</p>
-                </article>
+ <div class="k-grid-7s9a">
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">Q. 왜 단순한 '추천' 대신 '데이터 분석'인가?</h3>
+ <p>추천은 주관적 취향의 산물입니다. 데이터는 객관적 사실의 정리입니다. 우리는 당신에게 '내가 좋아하는 곳'이 아닌 '당신이 만족할 법한 조건을 갖춘 곳'을 찾는 도구를 제공합니다.</p>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">Q. 정보가 사실과 다를 경우 어떻게 하나?</h3>
-                    <p>우리는 지속적으로 데이터를 교차 검증합니다. 다만, 급변하는 시장 상황으로 인해 약간의 차이가 발생할 수 있습니다. 최종 확인은 항상 직접 이루어져야 합니다.</p>
-                </article>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">Q. 정보가 사실과 다를 경우 어떻게 하나?</h3>
+ <p>우리는 지속적으로 데이터를 교차 검증합니다. 다만, 급변하는 시장 상황으로 인해 약간의 차이가 발생할 수 있습니다. 최종 확인은 항상 직접 이루어져야 합니다.</p>
+ </article>
 
-                <article class="q-item-m1bz">
-                    <h3 class="x-item-z2ss-title">Q. 이 정보를 어디까지 신뢰해야 하나?</h3>
-                    <p>이 가이드는 선택의 '기준'을 세우는 데 유용합니다. 당신의 결정을 대신하지 않습니다. 데이터가 당신의 눈과 귀를 더 예리하게 만들어 줄 뿐입니다.</p>
-                </article>
-            </div>
-        </div>
+ <article class="q-item-m1bz">
+ <h3 class="x-item-z2ss-title">Q. 이 정보를 어디까지 신뢰해야 하나?</h3>
+ <p>이 가이드는 선택의 '기준'을 세우는 데 유용합니다. 당신의 결정을 대신하지 않습니다. 데이터가 당신의 눈과 귀를 더 예리하게 만들어 줄 뿐입니다.</p>
+ </article>
+ </div>
+ </div>
 
-    </main>
+ </main>
 
 </body>
 </html>
